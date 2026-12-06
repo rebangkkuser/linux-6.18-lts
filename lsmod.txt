@@ -1,0 +1,153 @@
+Module                  Size  Used by
+dm_mod                221184  0
+xfrm_user              69632  1
+xfrm_algo              16384  1 xfrm_user
+xt_set                 20480  0
+ip_set                 69632  1 xt_set
+xt_addrtype            12288  4
+nft_masq               12288  2
+bridge                393216  0
+stp                    12288  1 bridge
+llc                    16384  2 bridge,stp
+ccm                    20480  6
+vboxnetadp             28672  0
+vboxnetflt             40960  0
+vboxdrv               704512  2 vboxnetadp,vboxnetflt
+xt_connmark            12288  6
+xt_conntrack           12288  5
+xt_MASQUERADE          16384  3
+xt_tcpudp              16384  0
+xt_mark                12288  2
+nft_compat             20480  20
+nft_chain_nat          12288  8
+nf_nat                 65536  3 nft_masq,nft_chain_nat,xt_MASQUERADE
+nf_conntrack          204800  5 xt_conntrack,nf_nat,xt_connmark,nft_masq,xt_MASQUERADE
+nf_defrag_ipv6         24576  1 nf_conntrack
+nf_defrag_ipv4         12288  1 nf_conntrack
+tun                    69632  4
+intel_rapl_msr         20480  0
+intel_rapl_common      53248  1 intel_rapl_msr
+nf_tables             372736  195 nft_compat,nft_masq,nft_chain_nat
+x86_pkg_temp_thermal    16384  0
+intel_powerclamp       16384  0
+coretemp               16384  0
+kvm_intel             413696  0
+ath9k                 167936  0
+overlay               217088  0
+ath9k_common           20480  1 ath9k
+ath9k_hw              552960  2 ath9k_common,ath9k
+qrtr                   57344  2
+kvm                  1396736  1 kvm_intel
+ath                    40960  3 ath9k_common,ath9k,ath9k_hw
+snd_hda_codec_hdmi     98304  1
+irqbypass              12288  1 kvm
+snd_hda_codec_realtek   225280  1
+snd_hda_codec_generic   114688  1 snd_hda_codec_realtek
+mac80211             1454080  1 ath9k
+snd_hda_scodec_component    20480  1 snd_hda_codec_realtek
+crct10dif_pclmul       12288  1
+snd_hda_intel          61440  3
+ghash_clmulni_intel    16384  0
+snd_intel_dspcfg       40960  1 snd_hda_intel
+cryptd                 28672  1 ghash_clmulni_intel
+snd_intel_sdw_acpi     16384  1 snd_intel_dspcfg
+sha512_ssse3           53248  0
+libarc4                12288  1 mac80211
+sha256_ssse3           32768  0
+snd_hda_codec         217088  4 snd_hda_codec_generic,snd_hda_codec_hdmi,snd_hda_intel,snd_hda_codec_realtek
+snd_hda_core          143360  5 snd_hda_codec_generic,snd_hda_codec_hdmi,snd_hda_intel,snd_hda_codec,snd_hda_codec_realtek
+sha1_ssse3             32768  0
+cfg80211             1404928  4 ath9k_common,ath9k,ath,mac80211
+rtsx_usb_ms            24576  0
+asus_nb_wmi            32768  0
+rapl                   20480  0
+snd_hwdep              20480  1 snd_hda_codec
+memstick               24576  1 rtsx_usb_ms
+intel_cstate           20480  0
+asus_wmi               98304  1 asus_nb_wmi
+intel_uncore          262144  0
+snd_pcm               188416  4 snd_hda_codec_hdmi,snd_hda_intel,snd_hda_codec,snd_hda_core
+sparse_keymap          12288  1 asus_wmi
+pcspkr                 12288  0
+platform_profile       12288  1 asus_wmi
+snd_timer              53248  1 snd_pcm
+binfmt_misc            28672  1
+snd                   151552  14 snd_hda_codec_generic,snd_hda_codec_hdmi,snd_hwdep,snd_hda_intel,snd_hda_codec,snd_hda_codec_realtek,snd_timer,snd_pcm
+nls_ascii              12288  1
+nls_cp437              16384  1
+vfat                   24576  1
+fat                   102400  1 vfat
+rfkill                 40960  5 ath9k,asus_wmi,cfg80211
+soundcore              16384  1 snd
+ac                     16384  0
+joydev                 24576  0
+evdev                  28672  11
+sg                     45056  0
+msr                    12288  0
+i2c_dev                28672  0
+parport_pc             40960  0
+ppdev                  24576  0
+efi_pstore             12288  0
+lp                     20480  0
+parport                81920  3 parport_pc,lp,ppdev
+configfs               69632  1
+nfnetlink              20480  5 nft_compat,nf_tables,ip_set
+efivarfs               28672  1
+ip_tables              28672  0
+x_tables               53248  9 xt_conntrack,nft_compat,xt_tcpudp,xt_addrtype,xt_set,xt_connmark,ip_tables,xt_MASQUERADE,xt_mark
+autofs4                57344  2
+ext4                 1146880  1
+crc16                  12288  1 ext4
+mbcache                16384  1 ext4
+jbd2                  200704  1 ext4
+btrfs                2174976  0
+blake2b_generic        24576  0
+xor                    20480  1 btrfs
+raid6_pq              122880  1 btrfs
+libcrc32c              12288  4 nf_conntrack,nf_nat,btrfs,nf_tables
+crc32c_generic         12288  0
+rtsx_usb_sdmmc         36864  0
+sr_mod                 28672  0
+mmc_core              253952  1 rtsx_usb_sdmmc
+cdrom                  81920  1 sr_mod
+sd_mod                 81920  3
+rtsx_usb               32768  2 rtsx_usb_sdmmc,rtsx_usb_ms
+i915                 4386816  17
+ahci                   53248  3
+xhci_pci               24576  0
+xhci_hcd              364544  1 xhci_pci
+libahci                61440  1 ahci
+ehci_pci               16384  0
+libata                471040  2 libahci,ahci
+ehci_hcd              110592  1 ehci_pci
+iTCO_wdt               16384  0
+drm_buddy              12288  1 i915
+i2c_algo_bit           16384  1 i915
+intel_pmc_bxt          16384  1 iTCO_wdt
+drm_display_helper    274432  1 i915
+iTCO_vendor_support    12288  1 iTCO_wdt
+cec                    69632  2 drm_display_helper,i915
+usbcore               409600  5 xhci_hcd,ehci_pci,rtsx_usb,ehci_hcd,xhci_pci
+watchdog               49152  1 iTCO_wdt
+rc_core                73728  1 cec
+ttm                   102400  1 i915
+r8169                 126976  0
+psmouse               217088  0
+scsi_mod              331776  4 sd_mod,libata,sg,sr_mod
+drm_kms_helper        253952  2 drm_display_helper,i915
+crc32_pclmul           12288  0
+crc32c_intel           16384  3
+realtek                45056  1
+serio_raw              16384  0
+mdio_devres            12288  1 r8169
+i2c_i801               36864  0
+drm                   774144  11 drm_kms_helper,drm_display_helper,drm_buddy,i915,ttm
+libphy                233472  3 r8169,mdio_devres,realtek
+i2c_smbus              16384  1 i2c_i801
+scsi_common            16384  5 scsi_mod,sd_mod,libata,sg,sr_mod
+lpc_ich                28672  0
+usb_common             16384  3 xhci_hcd,usbcore,ehci_hcd
+video                  81920  3 asus_wmi,asus_nb_wmi,i915
+battery                28672  1 asus_wmi
+wmi                    28672  2 video,asus_wmi
+button                 24576  0
