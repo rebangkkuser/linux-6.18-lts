@@ -13,7 +13,6 @@ jobs:
 
       - name: config
         run: |
-          cp config-6.12 .config
           scripts/config --set-str LOCALVERSION "-baka"
           scripts/config -d LOCALVERSION_AUTO
           scripts/config --set-str SYSTEM_TRUSTED_KEYS ""
